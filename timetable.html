@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Weekly Schedule</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    @media print {
+      @page {
+        size: landscape;
+        margin: 0.5cm;
+      }
+      body {
+        margin: 0;
+        padding: 0;
+      }
+      .no-break {
+        page-break-inside: avoid;
+      }
+    }
+    .time-cell {
+      height: 40px;
+    }
+  </style>
+</head>
+<body class="bg-gray-100 p-4">
+    <div class="max-w-7xl mx-auto bg-white shadow-md rounded-lg overflow-hidden no-break">
+        <div class="p-6">
+            <h1 class="text-2xl font-bold text-center mb-6">Weekly Schedule</h1>
+            
+            <!-- Weekdays Schedule -->
+            <div class="mb-8">
+                <h2 class="text-xl font-semibold mb-4">Weekdays (Monday - Friday)</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full border-collapse">
+                        <thead>
+                            <tr>
+                                <th class="border p-2 w-32">Time/Day</th>
+                                <th class="border p-2">Monday</th>
+                                <th class="border p-2">Tuesday</th>
+                                <th class="border p-2">Wednesday</th>
+                                <th class="border p-2">Thursday</th>
+                                <th class="border p-2">Friday</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- 6:30 - 7:30 AM -->
+                            <tr>
+                                <td class="border p-2 font-medium">6:30 - 7:30 AM</td>
+                                <td class="border p-2 bg-blue-100 time-cell">Wake up + breakfast + quick review</td>
+                                <td class="border p-2 bg-blue-100 time-cell">Wake up + breakfast + quick review</td>
+                                <td class="border p-2 bg-blue-100 time-cell">Wake up + breakfast + quick review</td>
+                                <td class="border p-2 bg-blue-100 time-cell">Wake up + breakfast + quick review</td>
+                                <td class="border p-2 bg-blue-100 time-cell">Wake up + breakfast + quick review</td>
+                            </tr>
+                            <!-- 7:30 - 8:30 AM -->
+                            <tr>
+                                <td class="border p-2 font-medium">7:30 - 8:30 AM</td>
+                                <td class="border p-2 bg-purple-100 time-cell">Commute (bus)</td>
+                                <td class="border p-2 bg-purple-100 time-cell">Commute (bus)</td>
+                                <td class="border p-2 bg-purple-100 time-cell">Commute (bus)</td>
+                                <td class="border p-2 bg-purple-100 time-cell">Commute (bus)</td>
+                                <td class="border p-2 bg-purple-100 time-cell">Commute (bus)</td>
+                            </tr>
+                            <!-- 9:00 AM - 5:00 PM -->
+                            <tr>
+                                <td class="border p-2 font-medium">9:00 AM - 5:00 PM</td>
+                                <td class="border p-2 bg-yellow-100 time-cell">Job (8 hrs)</td>
+                                <td class="border p-2 bg-yellow-100 time-cell">Job (8 hrs)</td>
+                                <td class="border p-2 bg-yellow-100 time-cell">Job (8 hrs)</td>
+                                <td class="border p-2 bg-yellow-100 time-cell">Job (8 hrs)</td>
+                                <td class="border p-2 bg-yellow-100 time-cell">Job (8 hrs)</td>
+                            </tr>
+                            <!-- 5:00 - 6:30 PM -->
+                            <tr>
+                                <td class="border p-2 font-medium">5:00 - 6:30 PM</td>
+                                <td class="border p-2 bg-purple-100 time-cell">Commute back</td>
+                                <td class="border p-2 bg-purple-100 time-cell">Commute back</td>
+                                <td class="border p-2 bg-purple-100 time-cell">Commute back</td>
+                                <td class="border p-2 bg-purple-100 time-cell">Commute back</td>
+                                <td class="border p-2 bg-purple-100 time-cell">Commute back</td>
+                            </tr>
+                            <!-- 6:30 - 7:30 PM -->
+                            <tr>
+                                <td class="border p-2 font-medium">6:30 - 7:30 PM</td>
+                                <td class="border p-2 bg-pink-100 time-cell">Dinner + rest</td>
+                                <td class="border p-2 bg-pink-100 time-cell">Dinner + rest</td>
+                                <td class="border p-2 bg-pink-100 time-cell">Dinner + rest</td>
+                                <td class="border p-2 bg-pink-100 time-cell">Dinner + rest</td>
+                                <td class="border p-2 bg-pink-100 time-cell">Dinner + rest</td>
+                            </tr>
+                            <!-- 7:30 - 9:30 PM -->
+                            <tr>
+                                <td class="border p-2 font-medium">7:30 - 9:30 PM</td>
+                                <td class="border p-2 bg-green-100 time-cell">React projects</td>
+                                <td class="border p-2 bg-red-100 time-cell">School assignments</td>
+                                <td class="border p-2 bg-green-100 time-cell">React projects</td>
+                                <td class="border p-2 bg-red-100 time-cell">School assignments</td>
+                                <td class="border p-2 bg-indigo-100 time-cell">Freelance (Laravel)</td>
+                            </tr>
+                            <!-- 9:30 - 10:00 PM -->
+                            <tr>
+                                <td class="border p-2 font-medium">9:30 - 10:00 PM</td>
+                                <td class="border p-2 bg-gray-100 time-cell">Light review OR relax</td>
+                                <td class="border p-2 bg-gray-100 time-cell">Light review OR relax</td>
+                                <td class="border p-2 bg-gray-100 time-cell">Light review OR relax</td>
+                                <td class="border p-2 bg-gray-100 time-cell">Light review OR relax</td>
+                                <td class="border p-2 bg-gray-100 time-cell">Light review OR relax</td>
+                            </tr>
+                            <!-- 10:00 PM - 6:30 AM -->
+                            <tr>
+                                <td class="border p-2 font-medium">10:00 PM - 6:30 AM</td>
+                                <td class="border p-2 bg-blue-200 time-cell">Sleep</td>
+                                <td class="border p-2 bg-blue-200 time-cell">Sleep</td>
+                                <td class="border p-2 bg-blue-200 time-cell">Sleep</td>
+                                <td class="border p-2 bg-blue-200 time-cell">Sleep</td>
+                                <td class="border p-2 bg-blue-200 time-cell">Sleep</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- Saturday Schedule -->
+            <div class="mb-8 no-break">
+                <h2 class="text-xl font-semibold mb-4">Saturday</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Option A -->
+                    <div class="border rounded-lg p-4">
+                        <h3 class="font-semibold mb-3 text-lg">Option A (Study Evening)</h3>
+                        <table class="w-full border-collapse">
+                            <tbody>
+                                <tr>
+                                    <td class="border p-2 font-medium w-32">8:00 - 8:30 AM</td>
+                                    <td class="border p-2 bg-blue-100">Breakfast</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-2 font-medium">9:00 AM - 3:00 PM</td>
+                                    <td class="border p-2 bg-yellow-100">School</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-2 font-medium">3:00 - 5:00 PM</td>
+                                    <td class="border p-2 bg-purple-100">Travel / hang out / get home</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-2 font-medium">5:00 - 6:00 PM</td>
+                                    <td class="border p-2 bg-gray-100">Rest + snack</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-2 font-medium">6:00 - 7:00 PM</td>
+                                    <td class="border p-2 bg-pink-100">Dinner</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-2 font-medium">7:00 - 9:00 PM</td>
+                                    <td class="border p-2 bg-green-100">React practice (mini-project)</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-2 font-medium">9:00 - 9:30 PM</td>
+                                    <td class="border p-2 bg-gray-100">Light review OR relax</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-2 font-medium">10:00 PM - 8:00 AM</td>
+                                    <td class="border p-2 bg-blue-200">Sleep</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                    
+                    <!-- Option B -->
+                    <div class="border rounded-lg p-4">
+                        <h3 class="font-semibold mb-3 text-lg">Option B (Free Evening)</h3>
+                        <table class="w-full border-collapse">
+                            <tbody>
+                                <tr>
+                                    <td class="border p-2 font-medium w-32">8:00 - 8:30 AM</td>
+                                    <td class="border p-2 bg-blue-100">Breakfast</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-2 font-medium">9:00 AM - 3:00 PM</td>
+                                    <td class="border p-2 bg-yellow-100">School</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-2 font-medium">3:00 - 5:00 PM</td>
+                                    <td class="border p-2 bg-purple-100">Travel / hang out / get home</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-2 font-medium">5:00 - 7:00 PM</td>
+                                    <td class="border p-2 bg-pink-100">Dinner out / friends / full rest</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-2 font-medium">7:00 - 10:00 PM</td>
+                                    <td class="border p-2 bg-gray-100">Relax (movies, gaming, family, etc.)</td>
+                                </tr>
+                                <tr>
+                                    <td class="border p-2 font-medium">10:00 PM - 8:00 AM</td>
+                                    <td class="border p-2 bg-blue-200">Sleep</td>
+                                </tr>
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+                <p class="mt-3 text-sm italic">(Do Option B maybe 1 or 2 Saturdays per month — keeps you fresh but doesn't derail progress.)</p>
+            </div>
+
+            <!-- Sunday Schedule -->
+            <div class="no-break">
+                <h2 class="text-xl font-semibold mb-4">Sunday</h2>
+                <div class="overflow-x-auto">
+                    <table class="w-full border-collapse">
+                        <tbody>
+                            <tr>
+                                <td class="border p-2 font-medium w-32">8:00 - 8:30 AM</td>
+                                <td class="border p-2 bg-blue-100">Breakfast</td>
+                            </tr>
+                            <tr>
+                                <td class="border p-2 font-medium">9:00 AM - 2:00 PM</td>
+                                <td class="border p-2 bg-yellow-100">School</td>
+                            </tr>
+                            <tr>
+                                <td class="border p-2 font-medium">2:00 - 4:30 PM</td>
+                                <td class="border p-2 bg-purple-100">Travel / hang out / get home</td>
+                            </tr>
+                            <tr>
+                                <td class="border p-2 font-medium">4:30 - 5:30 PM</td>
+                                <td class="border p-2 bg-gray-100">Rest</td>
+                            </tr>
+                            <tr>
+                                <td class="border p-2 font-medium">5:30 - 6:30 PM</td>
+                                <td class="border p-2 bg-pink-100">Dinner</td>
+                            </tr>
+                            <tr>
+                                <td class="border p-2 font-medium">6:30 - 8:30 PM</td>
+                                <td class="border p-2 bg-indigo-100">Freelance backend (Laravel) OR exam prep</td>
+                            </tr>
+                            <tr>
+                                <td class="border p-2 font-medium">8:30 - 9:30 PM</td>
+                                <td class="border p-2 bg-gray-100">Short school review / notes / light coding</td>
+                            </tr>
+                            <tr>
+                                <td class="border p-2 font-medium">10:00 PM - 8:00 AM</td>
+                                <td class="border p-2 bg-blue-200">Sleep</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="mt-3 text-sm">You still get social time without guilt.</p>
+                <p class="text-sm">Even on "late return" days, you have 2–3 hours of productive focus in the evening.</p>
+                <p class="text-sm">Saturday is React-heavy, Sunday is Laravel + exam prep.</p>
+            </div>
+        </div>
+    </div>
+
+    <div class="max-w-7xl mx-auto mt-6 flex justify-center no-break">
+        <button onclick="window.print()" class="bg-blue-500 hover:bg-blue-700 text-white font-bold py-2 px-4 rounded no-print">
+            Print PDF
+        </button>
+    </div>
+</body>
+</html>
